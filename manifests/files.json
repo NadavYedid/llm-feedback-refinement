@@ -101,8 +101,8 @@
   },
   {
     "path": "docs/EXPERIMENT.md",
-    "size": 2896,
-    "sha256": "d8a7fd9c63a3a01310d5f859abbea07f5d0d3d7ff8e3dc11e58c80c9f57c5a25"
+    "size": 4241,
+    "sha256": "57de163cab472dbc962df1e4ca9c9a2ba30b22f753e58439d36db34ccb3b0869"
   },
   {
     "path": "docs/REPRODUCING.md",
@@ -256,13 +256,13 @@
   },
   {
     "path": "notebooks/05_pairwise_evaluation/Pairwise_AB_By_K.ipynb",
-    "size": 133555,
-    "sha256": "393579fb5f3172e4fcfb4c0e3ed15518af6ea2c81ddc457fda265f8710758a2f"
+    "size": 133608,
+    "sha256": "aef5d314de1b85984411d39eedb580fb0a19efb334bf4231436d39e0ac326adf"
   },
   {
     "path": "notebooks/05_pairwise_evaluation/Pairwise_AB_Cross_Condition.ipynb",
-    "size": 102392,
-    "sha256": "18c67a73379f839c07603ed5447e60407f04f236c3f83cdec49f212222e9fd19"
+    "size": 102445,
+    "sha256": "59b3bd139bf94acde4e2743002a65f19b52bb9a9fa1183ab3396e3e56e09bcd9"
   },
   {
     "path": "notebooks/06_example_bank/Build_Example_Bank.ipynb",

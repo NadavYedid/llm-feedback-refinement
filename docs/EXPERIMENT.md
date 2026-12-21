@@ -1,13 +1,40 @@
 # Experiment and output fields
 
-The reported population contains 283 projects. Historical Cluster 2 contains 129 projects. Zero-shot uses 60 targets; Few-shot and cross-condition comparisons use the same first 30 matched targets. The released manifests identify the targets without exposing individual grades.
+## Models used in the study
 
-## Conditions
+The [feedback generator](../notebooks/04_feedback_generation/Feedback_Generator.ipynb) runs the two in-loop evaluations sequentially. The blinded A/B judge compares feedback texts after generation.
 
-- Zero-shot: J=0, 60 targets, up to ten iterations.
-- Few-shot: J=2 or J=8, three selection methods, 30 targets, up to ten iterations.
-- Both in-loop evaluators must meet the configured threshold for early stopping. All reported chains reached ten iterations.
-- Evaluators are called sequentially in the recorded implementation.
+| Stage | Model |
+| --- | --- |
+| Feedback generation | `gpt-5.6-luna` |
+| Feedback length adjustment | `gpt-5.6-terra` |
+| Pedagogical evaluation | `gpt-4.1-mini` |
+| Notebook-alignment evaluation | `gpt-4.1-mini` |
+| Revision guideline generation | `gpt-4.1-mini` |
+| Cumulative memory update | `gpt-4.1-mini` |
+| [Within-condition A/B evaluation](../notebooks/05_pairwise_evaluation/Pairwise_AB_By_K.ipynb) | `gpt-6-luna` |
+| [Cross-condition A/B evaluation](../notebooks/05_pairwise_evaluation/Pairwise_AB_Cross_Condition.ipynb) | `gpt-6-luna` |
+
+## Experimental parameters
+
+| Parameter | Value |
+| --- | --- |
+| Student projects | 283 across 9 academic semesters |
+| Target population | 129 projects in Cluster 2 |
+| Zero-shot targets | 60 projects |
+| Few-shot and cross-condition targets | First 30 projects in the Zero-shot target order |
+| Examples per target (J) | 0 for Zero-shot, 2 or 8 for Few-shot |
+| Few-shot selection methods | Random, similarity and weighted similarity |
+| Maximum iterations (K) | 10 per chain |
+| Early stopping | Both evaluators score the feedback at least 98/100 in the same iteration |
+| Target feedback length | 1,000 words |
+| Length adjustment | Applied below 950 or above 1,100 words |
+| Generation and A/B position seeds | `RUN_SEED=42`, `POSITION_SEED=42` |
+| Previous feedback | Included from iteration 2 onward without the score line |
+| Cumulative memory | Enabled |
+| A/B presentation order | Randomized first order, then reversed for each non-identical pair |
+
+All 240 chains reached ten iterations. The [cohort manifest](../manifests/cohorts.json) records the target order without individual grades. See the [execution guide](REPRODUCING.md) for separate Zero-shot and Few-shot settings.
 
 ## Generation workbook
 
