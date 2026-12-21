@@ -1,0 +1,64 @@
+,Test,Estimate,CI_Low,CI_High,Effect_vs_Null,P_Raw,Projects_Total,Projects_Contributing,Rate_Contributions,P_Holm,Family,Null,Condition_Label,K,Pairs,Wins,Losses,Discordant,Identical,Decided
+0,J=0 - Zero-shot | K=2,0.8571428571428571,0.6956521739130435,1.0,0.3571428571428571,0.0015,30,21,21.0,0.0915,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,2,30,18,3,9,0,21
+1,J=0 - Zero-shot | K=3,0.8421052631578947,0.6666666666666666,1.0,0.3421052631578947,0.0052,30,19,19.0,0.286,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,3,30,16,3,11,0,19
+2,J=0 - Zero-shot | K=4,0.7857142857142857,0.6296296296296297,0.9285714285714286,0.2857142857142857,0.004,30,28,28.0,0.224,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,4,30,22,6,2,0,28
+3,J=0 - Zero-shot | K=5,0.8823529411764706,0.7058823529411765,1.0,0.38235294117647056,0.0024,30,17,17.0,0.14159999999999998,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,5,30,15,2,13,0,17
+4,J=0 - Zero-shot | K=6,0.75,0.5555555555555556,0.9333333333333333,0.25,0.0441,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,6,30,15,5,10,0,20
+5,J=0 - Zero-shot | K=7,0.47368421052631576,0.25,0.7058823529411765,-0.026315789473684237,1.0,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,7,30,9,10,11,0,19
+6,J=0 - Zero-shot | K=8,0.6666666666666666,0.45454545454545453,0.8571428571428571,0.16666666666666663,0.1857,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,8,30,14,7,9,0,21
+7,J=0 - Zero-shot | K=9,0.4375,0.2,0.6875,-0.0625,0.8063,30,16,16.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,9,30,7,9,14,0,16
+8,J=0 - Zero-shot | K=10,0.5263157894736842,0.29411764705882354,0.75,0.02631578947368418,1.0,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=0 - Zero-shot,10,30,10,9,11,0,19
+9,J=2 - Random | K=2,0.55,0.3333333333333333,0.7647058823529411,0.050000000000000044,0.8249,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,2,30,11,9,10,0,20
+10,J=2 - Random | K=3,0.68,0.48148148148148145,0.8521164021163983,0.18000000000000005,0.1104,30,25,25.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,3,30,17,8,5,0,25
+11,J=2 - Random | K=4,0.6842105263157895,0.4666666666666667,0.8888888888888888,0.1842105263157895,0.1642,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,4,30,13,6,11,0,19
+12,J=2 - Random | K=5,0.7,0.4782608695652174,0.8947368421052632,0.19999999999999996,0.1132,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,5,30,14,6,10,0,20
+13,J=2 - Random | K=6,0.6086956521739131,0.4,0.8077838827838815,0.10869565217391308,0.3878,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,6,30,14,9,7,0,23
+14,J=2 - Random | K=7,0.6363636363636364,0.43478260869565216,0.8333333333333334,0.13636363636363635,0.2903,30,22,22.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,7,30,14,8,8,0,22
+15,J=2 - Random | K=8,0.375,0.18518518518518517,0.5714285714285714,-0.125,0.3042,30,24,24.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,8,30,9,15,6,0,24
+16,J=2 - Random | K=9,0.5454545454545454,0.3333333333333333,0.75,0.045454545454545414,0.8337,30,22,22.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,9,30,12,10,8,0,22
+17,J=2 - Random | K=10,0.55,0.3333333333333333,0.7647058823529411,0.050000000000000044,0.8213,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Random,10,30,11,9,10,0,20
+18,J=2 - Similarity | K=2,0.7272727272727273,0.5263157894736842,0.9047619047619048,0.2272727272727273,0.057,30,22,22.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,2,30,16,6,8,0,22
+19,J=2 - Similarity | K=3,0.8571428571428571,0.6842105263157895,1.0,0.3571428571428571,0.0014,30,21,21.0,0.0882,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,3,30,18,3,9,0,21
+20,J=2 - Similarity | K=4,0.4782608695652174,0.2727272727272727,0.6842105263157895,-0.021739130434782594,1.0,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,4,30,11,12,7,0,23
+21,J=2 - Similarity | K=5,0.6521739130434783,0.45,0.84,0.15217391304347827,0.2053,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,5,30,15,8,7,0,23
+22,J=2 - Similarity | K=6,0.42105263157894735,0.2,0.6470588235294118,-0.07894736842105265,0.6515,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,6,30,8,11,11,0,19
+23,J=2 - Similarity | K=7,0.5,0.2777777777777778,0.72,0.0,1.0,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,7,30,10,10,10,0,20
+24,J=2 - Similarity | K=8,0.8571428571428571,0.6875,1.0,0.3571428571428571,0.0018,30,21,21.0,0.108,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,8,30,18,3,9,0,21
+25,J=2 - Similarity | K=9,0.5555555555555556,0.3157894736842105,0.7827639751552773,0.05555555555555558,0.8205,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,9,30,10,8,12,0,18
+26,J=2 - Similarity | K=10,0.3333333333333333,0.11764705882352941,0.5625,-0.16666666666666669,0.2429,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Similarity,10,30,6,12,12,0,18
+27,J=2 - Weighted Similarity | K=2,0.7727272727272727,0.5789473684210527,0.9473684210526315,0.2727272727272727,0.0162,30,22,22.0,0.8747999999999999,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,2,30,17,5,8,0,22
+28,J=2 - Weighted Similarity | K=3,0.8571428571428571,0.6842105263157895,1.0,0.3571428571428571,0.0014,30,21,21.0,0.0882,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,3,30,18,3,9,0,21
+29,J=2 - Weighted Similarity | K=4,0.6666666666666666,0.45454545454545453,0.8636363636363636,0.16666666666666663,0.189,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,4,30,14,7,9,0,21
+30,J=2 - Weighted Similarity | K=5,0.6111111111111112,0.375,0.8333333333333334,0.11111111111111116,0.4767,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,5,30,11,7,12,0,18
+31,J=2 - Weighted Similarity | K=6,0.6428571428571429,0.38461538461538464,0.9,0.1428571428571429,0.4203,30,14,14.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,6,30,9,5,16,0,14
+32,J=2 - Weighted Similarity | K=7,0.5789473684210527,0.35294117647058826,0.8,0.07894736842105265,0.6458,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,7,30,11,8,11,0,19
+33,J=2 - Weighted Similarity | K=8,0.5,0.2777777777777778,0.7142857142857143,0.0,1.0,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,8,30,10,10,10,0,20
+34,J=2 - Weighted Similarity | K=9,0.5652173913043478,0.36,0.7727272727272727,0.06521739130434778,0.6754,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,9,30,13,10,7,0,23
+35,J=2 - Weighted Similarity | K=10,0.7368421052631579,0.5263157894736842,0.9285714285714286,0.23684210526315785,0.063,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=2 - Weighted Similarity,10,30,14,5,11,0,19
+36,J=8 - Random | K=2,0.875,0.6923076923076923,1.0,0.375,0.0034,30,16,16.0,0.1938,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,2,30,14,2,14,0,16
+37,J=8 - Random | K=3,0.7368421052631579,0.5263157894736842,0.9230769230769231,0.23684210526315785,0.0641,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,3,30,14,5,11,0,19
+38,J=8 - Random | K=4,0.5,0.26666666666666666,0.7368421052631579,0.0,1.0,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,4,30,9,9,12,0,18
+39,J=8 - Random | K=5,0.5217391304347826,0.3181818181818182,0.7272727272727273,0.021739130434782594,1.0,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,5,30,12,11,7,0,23
+40,J=8 - Random | K=6,0.5263157894736842,0.3,0.75,0.02631578947368418,1.0,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,6,30,10,9,11,0,19
+41,J=8 - Random | K=7,0.5263157894736842,0.3,0.75,0.02631578947368418,1.0,30,19,19.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,7,30,10,9,11,0,19
+42,J=8 - Random | K=8,0.5714285714285714,0.34782608695652173,0.7777777777777778,0.0714285714285714,0.6576,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,8,30,12,9,9,0,21
+43,J=8 - Random | K=9,0.5652173913043478,0.36363636363636365,0.7619047619047619,0.06521739130434778,0.6763,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,9,30,13,10,7,0,23
+44,J=8 - Random | K=10,0.6,0.38095238095238093,0.8095238095238095,0.09999999999999998,0.5029,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Random,10,30,12,8,10,0,20
+45,J=8 - Similarity | K=2,0.6666666666666666,0.45814393939393944,0.8571428571428571,0.16666666666666663,0.1947,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,2,30,14,7,9,0,21
+46,J=8 - Similarity | K=3,0.65,0.4375,0.85,0.15000000000000002,0.267,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,3,30,13,7,10,0,20
+47,J=8 - Similarity | K=4,0.5714285714285714,0.36363636363636365,0.782608695652174,0.0714285714285714,0.6591,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,4,30,12,9,9,0,21
+48,J=8 - Similarity | K=5,0.85,0.6666666666666666,1.0,0.35,0.0029,30,20,20.0,0.1682,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,5,30,17,3,10,0,20
+49,J=8 - Similarity | K=6,0.5238095238095238,0.3125,0.7368421052631579,0.023809523809523836,1.0,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,6,30,11,10,9,0,21
+50,J=8 - Similarity | K=7,0.6470588235294118,0.4,0.8666666666666667,0.1470588235294118,0.3282,30,17,17.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,7,30,11,6,13,0,17
+51,J=8 - Similarity | K=8,0.5555555555555556,0.3181818181818182,0.7894736842105263,0.05555555555555558,0.8196,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,8,30,10,8,12,0,18
+52,J=8 - Similarity | K=9,0.5909090909090909,0.38095238095238093,0.7916666666666666,0.09090909090909094,0.519,30,22,22.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,9,30,13,9,8,0,22
+53,J=8 - Similarity | K=10,0.45,0.23795518207282917,0.6666666666666666,-0.04999999999999999,0.825,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Similarity,10,30,9,11,10,0,20
+54,J=8 - Weighted Similarity | K=2,0.75,0.55,0.9375,0.25,0.0424,30,20,20.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,2,30,15,5,10,0,20
+55,J=8 - Weighted Similarity | K=3,0.38095238095238093,0.18155080213903754,0.6,-0.11904761904761907,0.3859,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,3,30,8,13,9,0,21
+56,J=8 - Weighted Similarity | K=4,0.6521739130434783,0.45,0.84,0.15217391304347827,0.204,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,4,30,15,8,7,0,23
+57,J=8 - Weighted Similarity | K=5,0.6818181818181818,0.4782608695652174,0.8636363636363636,0.18181818181818177,0.1381,30,22,22.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,5,30,15,7,8,0,22
+58,J=8 - Weighted Similarity | K=6,0.6086956521739131,0.4090909090909091,0.8076923076923077,0.10869565217391308,0.4054,30,23,23.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,6,30,14,9,7,0,23
+59,J=8 - Weighted Similarity | K=7,0.6666666666666666,0.4444444444444444,0.875,0.16666666666666663,0.2372,30,18,18.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,7,30,12,6,12,0,18
+60,J=8 - Weighted Similarity | K=8,0.5238095238095238,0.3076923076923077,0.7368421052631579,0.023809523809523836,1.0,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,8,30,11,10,9,0,21
+61,J=8 - Weighted Similarity | K=9,0.5714285714285714,0.35693277310924376,0.782608695652174,0.0714285714285714,0.6576,30,21,21.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,9,30,12,9,9,0,21
+62,J=8 - Weighted Similarity | K=10,0.5625,0.3125,0.8125,0.0625,0.8057,30,16,16.0,1.0,K adjacent / 63 condition-transition tests,0.5,J=8 - Weighted Similarity,10,30,9,7,14,0,16

@@ -1,0 +1,7 @@
+,Evaluator,Score_Change,Later_Win_Rate,Wins,Losses,Discordant,Pairs
+0,Pedagogical,Score decreased,0.6232686980609419,225,136,166,527
+1,Pedagogical,Score increased,0.6021220159151194,227,150,188,565
+2,Pedagogical,Score unchanged,0.6365313653136532,345,197,256,798
+3,Alignment,Score decreased,0.5857519788918206,222,157,154,533
+4,Alignment,Score increased,0.65,247,133,209,589
+5,Alignment,Score unchanged,0.6295585412667947,328,193,247,768

@@ -1,0 +1,412 @@
+[
+  {
+    "path": ".gitattributes",
+    "size": 76,
+    "sha256": "e5e3bbf4dc66ecb3867117169e3529a4c2c5757f24a98f294e1c902885d6cc63"
+  },
+  {
+    "path": ".gitignore",
+    "size": 201,
+    "sha256": "0e84159a401b85f80e54cca23f5db2d5bb2cea9c50439b250c05ef26dba20540"
+  },
+  {
+    "path": "CITATION.cff",
+    "size": 425,
+    "sha256": "57d38f1ebaf49fbdcc0da823e1355a50042c5c6be6b55e4b9a3c661c0ca180b5"
+  },
+  {
+    "path": "README.md",
+    "size": 4350,
+    "sha256": "7bf49846f51a86fcb653656125df033cb81c62ed581eec4df46ccc9bde546088"
+  },
+  {
+    "path": "config/figures.json",
+    "size": 1479,
+    "sha256": "6be66cab30e5644b5cc3612b91b4ef6f746f1adf1131871012e12246ec656a75"
+  },
+  {
+    "path": "config/paths.example.json",
+    "size": 244,
+    "sha256": "48593587535cc85ad45626384caf7ec33e6482e0c9bd30766b0479344ee16a15"
+  },
+  {
+    "path": "config/result_files.json",
+    "size": 577,
+    "sha256": "82092a71cbaa014d5a642788114be01a142e676b69d4f5ee948fc57f06b86bff"
+  },
+  {
+    "path": "data/example_bank/Curated_Bank_C2_ZS_F1_L1.csv",
+    "size": 524069,
+    "sha256": "de8b36d8bcacb525086edc7e1ef1725136f0fb1ea5ca612d49ec99770e2ef2a8"
+  },
+  {
+    "path": "data/feature_importance/README.md",
+    "size": 285,
+    "sha256": "7680a595fa29bf1555055027ebe39f5c5b4ec48222b5902fe5115d5fa2f8eba7"
+  },
+  {
+    "path": "data/feature_importance/REPORT_best_model_per_cluster_classification.csv",
+    "size": 488,
+    "sha256": "7e1ab2e8d49e1e5a408fd77d7f3db410726c771c2934af596792d3b679870ddc"
+  },
+  {
+    "path": "data/feature_importance/REPORT_cluster_run_summary.csv",
+    "size": 113,
+    "sha256": "412f478c96991d212ba1c4e3bdb4bbf64c72c2bde25e76095d144f0433254d94"
+  },
+  {
+    "path": "data/feature_importance/REPORT_feature_importance_cluster_1.csv",
+    "size": 2410,
+    "sha256": "9e4310015c4119ac31457d4f345acaf1c59821972061c9e6261a375832f523f1"
+  },
+  {
+    "path": "data/feature_importance/REPORT_feature_importance_cluster_2.csv",
+    "size": 2788,
+    "sha256": "585d5d7ef1b59183d1fed1c62b8011f2acd94037711267c97095fdee17e92250"
+  },
+  {
+    "path": "data/project_grouping/cluster_level_cv_metrics.csv",
+    "size": 1155,
+    "sha256": "ffd881a3aa3663a9bccdae9791e6e26db849d99a566c81117e1284be32fc47cb"
+  },
+  {
+    "path": "data/project_grouping/pairwise_semester_distances.csv",
+    "size": 2663,
+    "sha256": "44b4e42fc77f2f5ee5b27e44e839ae94490283f446edb295d0ef92b831c4ec93"
+  },
+  {
+    "path": "data/project_grouping/per_semester_cv_metrics.csv",
+    "size": 2532,
+    "sha256": "c72361a5405089699a1af6b394562996bc1e8444a729dd51f3f1d965cd5d4ad3"
+  },
+  {
+    "path": "data/project_grouping/per_semester_run_summary.csv",
+    "size": 224,
+    "sha256": "495e00a6d19e3e81ba227a8c0059db8de053a6989f19b4d6c5dd31078995da5e"
+  },
+  {
+    "path": "data/project_grouping/semester_clusters_k2.csv",
+    "size": 89,
+    "sha256": "47e72f47e0607b333db47028a87875738c9d11b3ac0deb1f314cb7c124b5905c"
+  },
+  {
+    "path": "docs/CONFIGURATION.md",
+    "size": 2626,
+    "sha256": "c337a5e462c51f95031f012d1dea986507219f802977237db89b2a8cd4042c2c"
+  },
+  {
+    "path": "docs/EXPERIMENT.md",
+    "size": 2896,
+    "sha256": "d8a7fd9c63a3a01310d5f859abbea07f5d0d3d7ff8e3dc11e58c80c9f57c5a25"
+  },
+  {
+    "path": "docs/REPRODUCING.md",
+    "size": 4720,
+    "sha256": "6cdeb532690793d22d9a341c02092622348bfd2a16fdf404e64a8f1975d0eafb"
+  },
+  {
+    "path": "docs/VALIDATION.md",
+    "size": 2388,
+    "sha256": "3d9974baa204b2437e63707fba3fa468c210ff809992d4e1a19a7c7fc3d522ed"
+  },
+  {
+    "path": "figures/appendix/10_Mean_Feedback_Length_by_Iteration_All_2_400_Unique_Feedbacks.png",
+    "size": 53142,
+    "sha256": "6efd0c444128743843a64339d2453fd525c5f259f3a5f34f1eaeca3aade120d1"
+  },
+  {
+    "path": "figures/appendix/11_Later_K_Win_Rate_by_Relative_Feedback_Length_All_ZS_and_FS_Pairs.png",
+    "size": 32133,
+    "sha256": "3711be3b6628076fb028fc500db1674e0c07c9eb37a3136fdb4a340c006ff9af"
+  },
+  {
+    "path": "figures/appendix/12_A_B_Outcome_Shares_by_Experimental_Condition.png",
+    "size": 63684,
+    "sha256": "e6d3d3a8b38dae254ce492c042e5e737492a9250bc67453abba868639fc89d6a"
+  },
+  {
+    "path": "figures/appendix/13_Adjacent_Iteration_Outcomes_7_Conditions_x_30_Matched_Projects.png",
+    "size": 47788,
+    "sha256": "733a89b559ee333275023e681ab5efe34ff3e03ddadf67a26796a9635f644899"
+  },
+  {
+    "path": "figures/appendix/14_K_Preference_versus_Earlier_Iterations_Only_7_Conditions_x_30_Matched_Projects.png",
+    "size": 49261,
+    "sha256": "e729fa425cb33736b1edcd42c53eb1814900d4251792c915ae8d9c210bfabf90"
+  },
+  {
+    "path": "figures/appendix/15_K_Preference_versus_Earlier_Iterations_Only_All_Seven_Conditions.png",
+    "size": 291393,
+    "sha256": "f9bb5e8ec37d1bbdccec9415a01f84bfb051c7d89dde85d10480851f51e5a51d"
+  },
+  {
+    "path": "figures/appendix/16_Overall_Within_Condition_K_Performance_7_Conditions_x_30_Matched_Projects.png",
+    "size": 55096,
+    "sha256": "d99dcaae18153976ec7c326c9033ff7570a359cc22760b229def0b96a33be8d6"
+  },
+  {
+    "path": "figures/appendix/17_Pairwise_Outcomes_Against_K_1_All_Seven_Conditions.png",
+    "size": 120172,
+    "sha256": "a2d17551ffb27b1922f9904a5ff34eed16b3fe83a70edba0d2286d59d9a17ce1"
+  },
+  {
+    "path": "figures/appendix/18_Overall_Later_Iteration_Success_by_Experimental_Condition.png",
+    "size": 50478,
+    "sha256": "d1284458a74671e36d687f6198c5ac1b1e5cf693f084a88327ccaf4c9ef88e3c"
+  },
+  {
+    "path": "figures/appendix/19_Ranking_by_Number_of_Few_Shot_Examples.png",
+    "size": 19953,
+    "sha256": "343163d600bd11a959ddbe148fc037b56d44e12d479cc7f2ead61de04ae7ce32"
+  },
+  {
+    "path": "figures/appendix/20_Ranking_of_Example_Selection_Methods.png",
+    "size": 26795,
+    "sha256": "7d17c84114702a106e47061a07875d9f7c19e4f4e6515187fdafb0861dbd5b8b"
+  },
+  {
+    "path": "figures/appendix/21_Cross_Condition_Outcome_Shares_Across_All_Comparisons.png",
+    "size": 67037,
+    "sha256": "057d6a2de6c49487226d170a3a09306315b1fcbf1c20fbab4f57c1496e1dbeb2"
+  },
+  {
+    "path": "figures/appendix/22_Head_to_Head_Win_Share_Between_Experimental_Conditions.png",
+    "size": 103397,
+    "sha256": "cc34af4bff62f2abcdc5ce3e8ce5f66d2d347c785529eab72f243099bf564827"
+  },
+  {
+    "path": "figures/appendix/23_Adjacent_A_B_Preference_by_Direction_of_In_Loop_Score_Change.png",
+    "size": 38405,
+    "sha256": "24dc88c95c3f36cef0cf6673aaa7d93475f88ca23192ca5c3e38d4e46a72071b"
+  },
+  {
+    "path": "figures/main/3_Overall_A_B_Position_Selection_Rate_All_Experiments_Unified.png",
+    "size": 22682,
+    "sha256": "76bb1186fb6a4a93bd030f2e8b0dba85b4ae394be6073272ebde75a39ce7047b"
+  },
+  {
+    "path": "figures/main/4_Longer_Feedback_Selection_by_Experiment_Family_Associational_Diagnostic.png",
+    "size": 28332,
+    "sha256": "1289a0724165bbdb7be44bf0766de56712943b748bc45c482653cce6f90bab15"
+  },
+  {
+    "path": "figures/main/5_Adjacent_Iteration_Preference_K_versus_K_1_7_Conditions_x_30_Matched_Projects.png",
+    "size": 52010,
+    "sha256": "1b9b83d2c75a9ab0e128318ea043f3398b8dbd401097109a297166bc44bb5407"
+  },
+  {
+    "path": "figures/main/6_Within_Condition_Pairwise_Win_Share_by_Iteration_All_Seven_Conditions.png",
+    "size": 319996,
+    "sha256": "f31250fa6fe732f9036afc7518ebf1d4849d07793eb30bd943b39a7d69f9f023"
+  },
+  {
+    "path": "figures/main/7_Direct_Few_shot_versus_Zero_shot_A_B_Preferences_Matched_I_30.png",
+    "size": 38244,
+    "sha256": "895efd28da0fe6ce459b773a967651593b040534af9b948d0bdd4549c26bbb48"
+  },
+  {
+    "path": "figures/main/8_Cross_Condition_Consensus_Win_Share_by_Condition_and_K.png",
+    "size": 118421,
+    "sha256": "172a3b896c74f731717944db0ea90271852328ed2050489c899ee4dce847b110"
+  },
+  {
+    "path": "figures/main/9_Overall_Ranking_of_Experimental_Conditions.png",
+    "size": 38426,
+    "sha256": "46039cc0b60d235a17073acb7ac79e719b1f7eb914bdc410c7dfa95f58ee9f9d"
+  },
+  {
+    "path": "manifests/cohorts.json",
+    "size": 2076,
+    "sha256": "1f1ae38275de001b058b614e7984cb7d4f120f14fa1604de43695359911d58cf"
+  },
+  {
+    "path": "notebooks/01_data_preparation/Data_Preparation_Pipeline.ipynb",
+    "size": 22444,
+    "sha256": "faf89f51ccab0b5f14b92a6528058d46bfa04adc1e960a3ffa4e97fc3e3e73eb"
+  },
+  {
+    "path": "notebooks/02_project_grouping/Features_Influence_Classification.ipynb",
+    "size": 19189,
+    "sha256": "8827f473e692379d45f7348f6e9c9b2124b850dd9746ba33000cee9e59a6c133"
+  },
+  {
+    "path": "notebooks/02_project_grouping/Semester_Grouping_and_Classification.ipynb",
+    "size": 24417,
+    "sha256": "cc45e2ea1f5dcc459b6d1f1489aed5f169251b38804081fd62b3ef015f2a654c"
+  },
+  {
+    "path": "notebooks/03_descriptive_statistics/Descriptive_Statistics.ipynb",
+    "size": 23178,
+    "sha256": "a5560020cfb6f18b14886d074a4dfa8a5188ecd18f2aa9a5fdc0544a9c08ccb4"
+  },
+  {
+    "path": "notebooks/04_feedback_generation/Feedback_Generator.ipynb",
+    "size": 184417,
+    "sha256": "9614d7aea172a6b465e536da65b193ed512979e269c3549bdefad2fd9482de88"
+  },
+  {
+    "path": "notebooks/05_pairwise_evaluation/Pairwise_AB_By_K.ipynb",
+    "size": 133555,
+    "sha256": "393579fb5f3172e4fcfb4c0e3ed15518af6ea2c81ddc457fda265f8710758a2f"
+  },
+  {
+    "path": "notebooks/05_pairwise_evaluation/Pairwise_AB_Cross_Condition.ipynb",
+    "size": 102392,
+    "sha256": "18c67a73379f839c07603ed5447e60407f04f236c3f83cdec49f212222e9fd19"
+  },
+  {
+    "path": "notebooks/06_example_bank/Build_Example_Bank.ipynb",
+    "size": 25492,
+    "sha256": "e5b192c0a38d756f3ff60ad31b3127546f0cb745f0a85f488ba5e48244b851c4"
+  },
+  {
+    "path": "notebooks/07_results_analysis/Article_Graphs.ipynb",
+    "size": 169924,
+    "sha256": "c707a1de20e89b7f434e825e83a87009e24343e57ef9baa76a573adc17fc93e7"
+  },
+  {
+    "path": "requirements.txt",
+    "size": 190,
+    "sha256": "d10b787c8b84ecb0e9496c92af7f47d5c193c1e22731f4e5e23d90a23f79268c"
+  },
+  {
+    "path": "results/analysis/ab_position_inference.csv",
+    "size": 239,
+    "sha256": "5bba385336780ed08a0ca32b5fb2b6265ccfed3d607595d22a72966efd6f50ca"
+  },
+  {
+    "path": "results/analysis/article_inference.csv",
+    "size": 27220,
+    "sha256": "3bb041bffbf3d30053446f7377352c1fb7e9dab27d9450fbf54d698589a8c2c4"
+  },
+  {
+    "path": "results/analysis/condition_ranking.csv",
+    "size": 911,
+    "sha256": "fa723e937a0fd225be4718dd11e05ba84fcfc6599342ce0e3604db7531e93dbe"
+  },
+  {
+    "path": "results/analysis/cross_condition_k_matrix.csv",
+    "size": 1404,
+    "sha256": "9f04473d3f8d570cedc64d1cee13306c6553eec23ff637d4e6f3f856226039b9"
+  },
+  {
+    "path": "results/analysis/ext_adjacent.csv",
+    "size": 12463,
+    "sha256": "d826b4d739ec6da77ef7c2f8699b6d0ea10640c706bfa80bfb43bd912f5a39fc"
+  },
+  {
+    "path": "results/analysis/ext_adjacent_all.csv",
+    "size": 2047,
+    "sha256": "f0320e60fb01a8c664856286578f7e9d363d904d1dfa7de07daca93c9cf2420e"
+  },
+  {
+    "path": "results/analysis/ext_direct.csv",
+    "size": 3273,
+    "sha256": "2ceaca6a425a63ed2691dbef2f879eb61b9d91034a17529d98d40118af5211c3"
+  },
+  {
+    "path": "results/analysis/ext_length_inference.csv",
+    "size": 585,
+    "sha256": "3f3e15e93bb07b32ce505ff9ad885427064e348c53cf0d34ff1ab62f4145ec98"
+  },
+  {
+    "path": "results/analysis/ext_prior.csv",
+    "size": 12953,
+    "sha256": "73ba12c830668a5bf2902f0967148e4e2dc74a4de39ea12947bcd430546d6066"
+  },
+  {
+    "path": "results/analysis/ext_prior_all.csv",
+    "size": 2041,
+    "sha256": "3eaed0f88289ceb84075baa605b910cb4e2927aac9533b496583c06aaec143ab"
+  },
+  {
+    "path": "results/analysis/head_to_head.csv",
+    "size": 883,
+    "sha256": "ee4f6e691fdb221e6f63d8dfd07248ee06bd768fe8838f2b031fc5f3e1d12e8d"
+  },
+  {
+    "path": "results/analysis/review_family_summary.csv",
+    "size": 497,
+    "sha256": "937e76bcb57d539bf3fb7b8c314c0eb510445b4cc956b8571d8c02254271d039"
+  },
+  {
+    "path": "results/analysis/score_change_table.csv",
+    "size": 438,
+    "sha256": "c6d34f7211b9ce78359956b023b8a2d669bb6eecef0dc41864c22aaae1e2b53e"
+  },
+  {
+    "path": "results/descriptive_statistics/descriptive_stats_by_semester.csv",
+    "size": 865,
+    "sha256": "63c5202a19febf79e09a8c25cfe21ad43eac4ae25dd6e90a36e333ec009a23ac"
+  },
+  {
+    "path": "results/descriptive_statistics/descriptive_stats_by_year.csv",
+    "size": 498,
+    "sha256": "65b2155b838e14ef66c378924fb8957dff656fed8f47da3bbdbf25438e5e7671"
+  },
+  {
+    "path": "results/descriptive_statistics/pairwise_effect_sizes_by_semester.csv",
+    "size": 2604,
+    "sha256": "121ce27512c162d43c535221c63d93063cd558feac18f943bb4102190be7703a"
+  },
+  {
+    "path": "results/descriptive_statistics/pairwise_effect_sizes_by_year.csv",
+    "size": 752,
+    "sha256": "e10903447129bfc748de55595819d666d4564cd84ef959bc6b542e567cc5673c"
+  },
+  {
+    "path": "results/feedback_generation/few_shot/FS_F1_L1_J2-8_C2-RSW_I30_K10_2026-10-26_21-39-39.xlsx",
+    "size": 15370917,
+    "sha256": "01eb2d0eb55224f1f122543e648842fef08dd4c65f5b2dc970564d2082d7b00a"
+  },
+  {
+    "path": "results/feedback_generation/zero_shot/ZS_F1_L1_J0_C2-R_I60_K10_2026-10-06_16-01-03.xlsx",
+    "size": 4821243,
+    "sha256": "634899f3f2a631765b9418036d58a64848f99bf32ff30e52e4be2398f1082dd7"
+  },
+  {
+    "path": "results/pairwise_evaluation/cross_condition/AB_CROSS_F1_L1_J0-2-8_C2-RSW_I30_K10_SWAP_2026-10-29_05-33-19.xlsx",
+    "size": 33136716,
+    "sha256": "f8b784bc71ef3d97f7f024ea908d3584554783c1360e703491b606199cb839e0"
+  },
+  {
+    "path": "results/pairwise_evaluation/few_shot/AB_FS_F1_L1_J2-8_C2-RSW_I30_K10_SWAP_2026-10-29_21-06-41.xlsx",
+    "size": 38455710,
+    "sha256": "f0a7892d5372962208a7c1039fa1b099f55ff47d98007c14ea8e307222bfec71"
+  },
+  {
+    "path": "results/pairwise_evaluation/zero_shot/AB_ZS_F1_L1_J0_C2-R_I60_K10_SWAP_2026-10-07_06-31-59.xlsx",
+    "size": 12978425,
+    "sha256": "448f15bb47aa793df08b43107a15b5545e7d0343375b3e69b51832dee82ef70e"
+  },
+  {
+    "path": "scripts/preflight.py",
+    "size": 2875,
+    "sha256": "df254aa7d84de2749e237716c1e6597117983b979e9c3f61cc0acd18c8878b78"
+  },
+  {
+    "path": "scripts/run_analysis.py",
+    "size": 637,
+    "sha256": "5cb2692cade63bfc0b3b8865fc92884e6ecff817894660d13cb7df87f10da49b"
+  },
+  {
+    "path": "src/data_processing.py",
+    "size": 10257,
+    "sha256": "57a860f8f147b86539cb0156cfd610c1ce6b4fccb3cdd523907ff049253da608"
+  },
+  {
+    "path": "src/feedback_tools.py",
+    "size": 15844,
+    "sha256": "07c1326fdc1f4715128eb9c5c26a3c407e2f58eb83724df3c50ccc97fc3a46bc"
+  },
+  {
+    "path": "src/study_paths.py",
+    "size": 3443,
+    "sha256": "c15b08af7342ec1e1e28ac1494717294699813491082d85a6b02874d672a79d5"
+  },
+  {
+    "path": "tests/test_release.py",
+    "size": 2201,
+    "sha256": "be542b97789faef90a4eaad5e2060e78e76f8fa5f4521c58df9955b3e7f266c6"
+  }
+]

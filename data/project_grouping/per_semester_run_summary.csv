@@ -1,0 +1,10 @@
+semester,status,reason
+sp_21,ok,
+sp_24,ok,
+sp_25,ok,
+su_22,ok,
+wi_24,ok,
+wi_25,ok,
+sp_22,skipped,min_class_count=1 -> cv_splits=1
+sp_23,skipped,min_class_count=1 -> cv_splits=1
+su_21,skipped,min_class_count=1 -> cv_splits=1

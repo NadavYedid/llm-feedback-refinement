@@ -1,0 +1,7 @@
+Family,Tests,Min_P_Raw,Min_P_Holm,Adjusted_Equals_One,Significant
+Direct J/method/FS-ZS / 15 contrasts across all K,15,0.0685,1.0,15,0
+K adjacent / 63 condition-transition tests,63,0.0014,0.0882,53,0
+K adjacent / 63 condition-transition tests / combined curve,9,0.0001,0.0009000000000000001,0,4
+K prior-only / 63 condition-K tests,63,0.0001,0.0063,47,5
+K prior-only / 63 condition-K tests / combined curve,9,0.0001,0.0009000000000000001,2,6
+Longer-text preference / 3 families,3,0.0006,0.0018,0,3
