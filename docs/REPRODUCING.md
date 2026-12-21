@@ -1,10 +1,12 @@
 # Execution guide
 
+Use section A to recover the reported tables and figures. For historical selection, retain the saved datasets, example bank and weights. Section B describes a new paid experiment. Section C rebuilds the inputs offline for a sensitivity analysis. See [validation results](VALIDATION.md) for the observed differences.
+
 ## A. Reproduce the reported analysis
 
 Install `requirements.txt` and run `python scripts/run_analysis.py`, or execute `notebooks/07_results_analysis/Article_Graphs.ipynb` in order. This uses the five saved public result workbooks. It requires neither private project data nor an API key.
 
-Numerical tables are saved to `OUTPUT_ROOT/analysis/`, PNGs to `OUTPUT_ROOT/figures/`, and a ZIP contains the 21 selected figures. Main figures are numbered 3-9; appendix figures are numbered 10-23. Rendering does not rely on notebook outputs being saved first.
+Numerical tables are saved to `OUTPUT_ROOT/analysis/`, PNGs to `OUTPUT_ROOT/figures/`, and a ZIP contains the 21 selected figures. Main figures are numbered 3-9; appendix figures are numbered 10-23. PNG export uses 100 DPI to match the reference files. Compare tables with `results/analysis/` and PNGs with `figures/main/` and `figures/appendix/`. Clear any workbook overrides before replaying the published analysis.
 
 ## B. Run a new experiment using the historical target population
 
@@ -36,12 +38,18 @@ Live generation, repair, evaluation, memory updating, and A/B judging incur char
 
 The notebooks retain checkpoint support for resuming the same new experiment. Import from smaller historical experiments is disabled by default. The released historical workbooks are not copied into a new run's checkpoints.
 
-## C. Optional preparation and modeling
+## C. Rebuild upstream inputs offline
 
-`Data_Preparation_Pipeline.ipynb` reads the private projects and raw grades and writes new preparation artifacts to `OUTPUT_ROOT/prepared/`. It does not overwrite the frozen private datasets. `Semester_Grouping_and_Classification.ipynb` and `Features_Influence_Classification.ipynb` read frozen inputs by default and write newly computed outputs separately. `Descriptive_Statistics.ipynb` summarizes the frozen unified dataset.
+Use a separate output directory and authorized access to the private repository. The example below uses paths relative to the public repository root. Set the variables in the kernel environment before importing the path helpers. Restart the kernel at each stage and retain the applicable settings. Keep the saved workbook paths for bank construction.
 
-To study a fully regenerated dataset, explicitly set `THESIS_DATASETS_ROOT` to the regenerated directory, then set the grouping and feature overrides for subsequent stages. Compare population, metadata, grades, and cluster membership before using these new inputs to describe the historical experiment. Current anonymized notebooks and raw preparation are not asserted to regenerate every historical metadata field exactly.
+1. Set `THESIS_OUTPUT_ROOT=runs/rebuild`. Run `Data_Preparation_Pipeline.ipynb` with the private raw grades and notebooks. Check for 283 matched records and no duplicate semester/project keys.
+2. Set `THESIS_DATASETS_ROOT=runs/rebuild/prepared/datasets`. Run `Semester_Grouping_and_Classification.ipynb` and `Descriptive_Statistics.ipynb`. Compare the cluster assignments, project order and grade summaries with the historical tables.
+3. Keep the unified dataset setting and set `THESIS_GROUPING_ROOT=runs/rebuild/project_grouping`. Run `Features_Influence_Classification.ipynb`. Compare the selected models and feature weights before using them.
+4. Switch `THESIS_DATASETS_ROOT` to `runs/rebuild/project_grouping`, where the cluster-specific CSVs were written. Run `Build_Example_Bank.ipynb` with `WRITE_BANK=True` and the saved Zero-shot judgments. The rebuilt bank goes to `runs/rebuild/data/example_bank/`.
+5. To use the rebuilt inputs for selection, keep the cluster-specific dataset setting and set `THESIS_FEATURE_ROOT=runs/rebuild/feature_importance` and `THESIS_EXAMPLE_BANK=runs/rebuild/data/example_bank/Curated_Bank_C2_ZS_F1_L1.csv`. Stop before live generation to avoid API charges. Clear these overrides before switching back to historical inputs.
+
+For an offline check of the historical bank alone, use the default paths and run `Build_Example_Bank.ipynb` with `WRITE_BANK=False`. The notebook compares the reconstructed bank with the saved CSV.
 
 ## Input protection
 
-Each notebook starts in a fresh namespace. Change configuration before executing its remaining cells. Run each notebook in order from the first cell. Do not mix checkpoints from different experimental configurations or overwrite saved historical results with a new run.
+Keep private outputs under the same access restrictions as their inputs. Use a fresh output directory for each independent experiment and reuse checkpoints only with the same configuration. Preserve the historical row order and keep the original datasets, weights and workbooks unchanged.

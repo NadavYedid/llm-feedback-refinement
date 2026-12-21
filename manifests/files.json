@@ -106,13 +106,13 @@
   },
   {
     "path": "docs/REPRODUCING.md",
-    "size": 4720,
-    "sha256": "6cdeb532690793d22d9a341c02092622348bfd2a16fdf404e64a8f1975d0eafb"
+    "size": 6170,
+    "sha256": "786ca59b3a5399c665b1e9f919f2f4e5f2d273f7b147c552fcb2325ab16cd651"
   },
   {
     "path": "docs/VALIDATION.md",
-    "size": 2388,
-    "sha256": "3d9974baa204b2437e63707fba3fa468c210ff809992d4e1a19a7c7fc3d522ed"
+    "size": 4205,
+    "sha256": "8d5279cf2a1f5597a7d07b3abc2f1d0b47d1fafe46623fdecc52743840786b88"
   },
   {
     "path": "figures/README.md",
@@ -236,13 +236,13 @@
   },
   {
     "path": "notebooks/02_project_grouping/Features_Influence_Classification.ipynb",
-    "size": 21070,
-    "sha256": "d2fb18c2a737efaedac2c697df63ca31c65024e3ac36c7831fdd83b4479ab654"
+    "size": 20991,
+    "sha256": "03617384e6d01c9d09460ec2b0144749225e8373b64d74e8cfa3a1ebb11ec075"
   },
   {
     "path": "notebooks/02_project_grouping/Semester_Grouping_and_Classification.ipynb",
-    "size": 26668,
-    "sha256": "05dfc546823836996c96d23266b42bc211a35a992e8cf2a2e57dbb944bdab2f5"
+    "size": 26590,
+    "sha256": "84b4902524d52dd900353ddca0afd31346dd86a832c618137b1a9ad8c7638288"
   },
   {
     "path": "notebooks/03_descriptive_statistics/Descriptive_Statistics.ipynb",
@@ -266,8 +266,8 @@
   },
   {
     "path": "notebooks/06_example_bank/Build_Example_Bank.ipynb",
-    "size": 25492,
-    "sha256": "e5b192c0a38d756f3ff60ad31b3127546f0cb745f0a85f488ba5e48244b851c4"
+    "size": 25852,
+    "sha256": "809b9d8146670694a8c3d3df20fa08fb5711effef21d84d84663cf34a09f19da"
   },
   {
     "path": "notebooks/07_results_analysis/Article_Graphs.ipynb",
@@ -427,7 +427,7 @@
   {
     "path": "src/study_paths.py",
     "size": 3443,
-    "sha256": "c15b08af7342ec1e1e28ac1494717294699813491082d85a6b02874d672a79d5"
+    "sha256": "66bb7940073dd2dda86793dc601fa82012a45acb1a75bfd52f0f11bed2126215"
   },
   {
     "path": "tests/test_release.py",

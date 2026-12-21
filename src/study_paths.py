@@ -58,7 +58,7 @@ def export_figure(fig, title):
             stem = re.sub("[^A-Za-z0-9]+","_",title).strip("_")
             p = OUTPUT_ROOT/"figures"/folder/f"{start+titles[key].index(title)}_{stem}.png"
             p.parent.mkdir(parents=True,exist_ok=True)
-            fig.savefig(p, dpi=160, bbox_inches="tight")
+            fig.savefig(p, dpi=100, bbox_inches="tight")
             EXPORTED_FIGURES[title] = p
 
 def export_figures_zip():
