@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+config/paths.local.json
+runs/
+local_data/
+llm-feedback-refinement-data/
+*.log
+.DS_Store
+/projects/
+/grades/
+/datasets/

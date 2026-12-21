@@ -1,0 +1,27 @@
+{
+  "ARTICLE_FIGURES": [
+    "Overall A/B Position Selection Rate - All Experiments - Unified",
+    "Longer-Feedback Selection by Experiment Family - Associational Diagnostic",
+    "Adjacent-Iteration Preference: K versus K-1 - 7 Conditions x 30 Matched Projects",
+    "Within-Condition Pairwise Win Share by Iteration - All Seven Conditions",
+    "Direct Few-shot versus Zero-shot A/B Preferences - Matched I=30",
+    "Cross-Condition Consensus Win Share by Condition and K",
+    "Overall Ranking of Experimental Conditions"
+  ],
+  "APPENDIX_FIGURES": [
+    "Mean Feedback Length by Iteration - All 2,400 Unique Feedbacks",
+    "Later-K Win Rate by Relative Feedback Length - All ZS and FS Pairs",
+    "A/B Outcome Shares by Experimental Condition",
+    "Adjacent-Iteration Outcomes - 7 Conditions x 30 Matched Projects",
+    "K Preference versus Earlier Iterations Only - 7 Conditions x 30 Matched Projects",
+    "K Preference versus Earlier Iterations Only - All Seven Conditions",
+    "Overall Within-Condition K Performance - 7 Conditions x 30 Matched Projects",
+    "Pairwise Outcomes Against K=1 - All Seven Conditions",
+    "Overall Later-Iteration Success by Experimental Condition",
+    "Ranking by Number of Few-Shot Examples",
+    "Ranking of Example-Selection Methods",
+    "Cross-Condition Outcome Shares Across All Comparisons",
+    "Head-to-Head Win Share Between Experimental Conditions",
+    "Adjacent A/B Preference by Direction of In-Loop Score Change"
+  ]
+}

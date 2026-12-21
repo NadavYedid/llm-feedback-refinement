@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the thesis and this repository when using this work."
+title: "Iterative Prompt Refinement for LLM-Generated Feedback on Data Science Projects"
+type: software
+authors:
+  - family-names: "Yedid"
+    given-names: "Nadav David"
+repository-code: "https://github.com/NadavYedid/llm-feedback-refinement"
+url: "https://github.com/NadavYedid/llm-feedback-refinement"
+date-released: 2026-12-21

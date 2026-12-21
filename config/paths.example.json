@@ -1,0 +1,7 @@
+{
+  "private_root": "../llm-feedback-refinement-data",
+  "output_root": "runs/local",
+  "grouping_root": "data/project_grouping",
+  "feature_root": "data/feature_importance",
+  "example_bank": "data/example_bank/Curated_Bank_C2_ZS_F1_L1.csv"
+}

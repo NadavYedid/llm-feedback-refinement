@@ -1,0 +1,7 @@
+{
+  "cross_ab": "results/pairwise_evaluation/cross_condition/AB_CROSS_F1_L1_J0-2-8_C2-RSW_I30_K10_SWAP_2026-10-29_05-33-19.xlsx",
+  "fs_generation": "results/feedback_generation/few_shot/FS_F1_L1_J2-8_C2-RSW_I30_K10_2026-10-26_21-39-39.xlsx",
+  "fs_ab": "results/pairwise_evaluation/few_shot/AB_FS_F1_L1_J2-8_C2-RSW_I30_K10_SWAP_2026-10-29_21-06-41.xlsx",
+  "zs_generation": "results/feedback_generation/zero_shot/ZS_F1_L1_J0_C2-R_I60_K10_2026-10-06_16-01-03.xlsx",
+  "zs_ab": "results/pairwise_evaluation/zero_shot/AB_ZS_F1_L1_J0_C2-R_I60_K10_SWAP_2026-10-07_06-31-59.xlsx"
+}
