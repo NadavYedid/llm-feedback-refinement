@@ -26,7 +26,7 @@ The default saved workbooks are listed in `config/result_files.json`. Public ana
 Dataset and bank records store private-repository-relative paths, for example:
 
 ```text
-projects/notebooks_spring_2024/28_Video_Application.ipynb
+projects/notebooks_spring_2024/28_Video application.ipynb
 ```
 
 The reader joins the path to `THESIS_DATA_ROOT`, reads the notebook text, and places the required content in the model prompt. The model does not fetch a GitHub or Drive link.

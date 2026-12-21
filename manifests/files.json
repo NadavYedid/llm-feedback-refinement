@@ -16,8 +16,8 @@
   },
   {
     "path": "README.md",
-    "size": 4350,
-    "sha256": "7bf49846f51a86fcb653656125df033cb81c62ed581eec4df46ccc9bde546088"
+    "size": 4596,
+    "sha256": "be3fbc69ae3aee4ee68b43d957be2dcc349002005f4766d96f864bd675d9384e"
   },
   {
     "path": "config/figures.json",
@@ -33,6 +33,11 @@
     "path": "config/result_files.json",
     "size": 577,
     "sha256": "82092a71cbaa014d5a642788114be01a142e676b69d4f5ee948fc57f06b86bff"
+  },
+  {
+    "path": "data/README.md",
+    "size": 1245,
+    "sha256": "cf0c6029cae4e0145f78b92c7c952a510dddc558d90a3248f5e1b562d5544b3e"
   },
   {
     "path": "data/example_bank/Curated_Bank_C2_ZS_F1_L1.csv",
@@ -92,7 +97,7 @@
   {
     "path": "docs/CONFIGURATION.md",
     "size": 2626,
-    "sha256": "c337a5e462c51f95031f012d1dea986507219f802977237db89b2a8cd4042c2c"
+    "sha256": "0b799169bcbc433838d0bfd9c841cdbccb76824f39aae69abbc35f25a4ddb7fb"
   },
   {
     "path": "docs/EXPERIMENT.md",
@@ -108,6 +113,11 @@
     "path": "docs/VALIDATION.md",
     "size": 2388,
     "sha256": "3d9974baa204b2437e63707fba3fa468c210ff809992d4e1a19a7c7fc3d522ed"
+  },
+  {
+    "path": "figures/README.md",
+    "size": 3824,
+    "sha256": "f59e7fe56dafb657e9b18a65ce378fcdbdff4abff1a6cd51f76d701822ce25d3"
   },
   {
     "path": "figures/appendix/10_Mean_Feedback_Length_by_Iteration_All_2_400_Unique_Feedbacks.png",
@@ -226,18 +236,18 @@
   },
   {
     "path": "notebooks/02_project_grouping/Features_Influence_Classification.ipynb",
-    "size": 19189,
-    "sha256": "8827f473e692379d45f7348f6e9c9b2124b850dd9746ba33000cee9e59a6c133"
+    "size": 21070,
+    "sha256": "d2fb18c2a737efaedac2c697df63ca31c65024e3ac36c7831fdd83b4479ab654"
   },
   {
     "path": "notebooks/02_project_grouping/Semester_Grouping_and_Classification.ipynb",
-    "size": 24417,
-    "sha256": "cc45e2ea1f5dcc459b6d1f1489aed5f169251b38804081fd62b3ef015f2a654c"
+    "size": 26668,
+    "sha256": "05dfc546823836996c96d23266b42bc211a35a992e8cf2a2e57dbb944bdab2f5"
   },
   {
     "path": "notebooks/03_descriptive_statistics/Descriptive_Statistics.ipynb",
-    "size": 23178,
-    "sha256": "a5560020cfb6f18b14886d074a4dfa8a5188ecd18f2aa9a5fdc0544a9c08ccb4"
+    "size": 25263,
+    "sha256": "f1033d7bbd02e4040b85cb3d6dff48dfa4fc5f2207985aadb391c3c2ad876055"
   },
   {
     "path": "notebooks/04_feedback_generation/Feedback_Generator.ipynb",
@@ -265,9 +275,19 @@
     "sha256": "c707a1de20e89b7f434e825e83a87009e24343e57ef9baa76a573adc17fc93e7"
   },
   {
+    "path": "notebooks/README.md",
+    "size": 2550,
+    "sha256": "0a243b405407321f3f6aa4df03cc905d3b0fc7ce285a846ec1b0d4f5c8c7e67d"
+  },
+  {
     "path": "requirements.txt",
     "size": 190,
     "sha256": "d10b787c8b84ecb0e9496c92af7f47d5c193c1e22731f4e5e23d90a23f79268c"
+  },
+  {
+    "path": "results/README.md",
+    "size": 1557,
+    "sha256": "0a3b0c2de26b93767241660b6d637367cea5a9caebc2838f6f30df032fff406f"
   },
   {
     "path": "results/analysis/ab_position_inference.csv",
@@ -378,6 +398,11 @@
     "path": "results/pairwise_evaluation/zero_shot/AB_ZS_F1_L1_J0_C2-R_I60_K10_SWAP_2026-10-07_06-31-59.xlsx",
     "size": 12978425,
     "sha256": "448f15bb47aa793df08b43107a15b5545e7d0343375b3e69b51832dee82ef70e"
+  },
+  {
+    "path": "scripts/README.md",
+    "size": 1132,
+    "sha256": "1b1bfafaa86c4d96e13c7768a55740b49df82aa14587a91572a89c5cf7560cb4"
   },
   {
     "path": "scripts/preflight.py",

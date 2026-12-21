@@ -2,6 +2,10 @@
 
 Research code and saved results for Nadav David Yedid's MSc thesis. The study examines refinement iterations, example counts, and example-selection methods for feedback on student Jupyter notebooks.
 
+## Folder guides
+
+[Notebooks](notebooks/README.md) · [Data](data/README.md) · [Results](results/README.md) · [Figures](figures/README.md) · [Scripts](scripts/README.md) · [Experiment](docs/EXPERIMENT.md) · [Validation](docs/VALIDATION.md)
+
 ## What can be reproduced
 
 - **Public access:** reanalyze the saved feedback and A/B judgments and regenerate the statistical tables and all 21 article/appendix figures. No API key or private project access is needed.
