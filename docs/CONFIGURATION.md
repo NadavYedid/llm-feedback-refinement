@@ -33,6 +33,12 @@ The reader joins the path to `THESIS_DATA_ROOT`, reads the notebook text, and pl
 
 Two large notebooks are stored as `.ipynb.gz` to stay below GitHub's per-file size limit. The reader automatically accepts the compressed counterpart of a logical `.ipynb` path. Compression is lossless and checked against the original-byte hash in the private project manifest. Student code is never executed by this loader.
 
+## Keeping Colab outputs
+
+The notebooks resolve paths from local repository checkouts. Set `THESIS_CODE_ROOT` to the public checkout if the runtime starts elsewhere. For private stages, keep the data checkout beside the public checkout or set `THESIS_DATA_ROOT`. Configure paths before the first setup cell imports `study_paths`. Restart the kernel after changing settings.
+
+Colab runtime storage is temporary. For a long run, make an authorized persistent directory available to the runtime first. Set `THESIS_OUTPUT_ROOT` to its absolute path in a separate setup cell. Confirm that it is writable and persists across sessions. Reconnect it before resuming with the same settings. Otherwise, copy outputs and checkpoints to persistent storage before ending the session. Keep private records and checkpoints out of the public repository. Colab Secrets supplies credentials independently of file storage.
+
 ## Outputs and credentials
 
 Use a different `THESIS_OUTPUT_ROOT` for an independent experiment. Reuse the same one only when intentionally resuming its checkpoints. Historical public and private inputs remain read only.
