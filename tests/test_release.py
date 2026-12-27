@@ -11,12 +11,24 @@ sys.path.insert(0,str(ROOT/"scripts"))
 from preflight import check_public, saved_result
 
 class TestRelease(unittest.TestCase):
+    def test_baseline_feedback(self):
+        import hashlib
+        feedback = pd.read_excel(saved_result("baseline_generation")).rename(columns={"k":"K"})
+        pairs = pd.read_csv(saved_result("baseline_pairs"))
+        keys = ["I", "Target_Row_Index", "K"]
+        self.assertEqual(len(feedback), 300)
+        self.assertTrue(feedback.Feedback_Word_Count.between(950, 1100).all())
+        for text, digest in zip(feedback.Generated_Feedback, feedback.Feedback_Hash):
+            self.assertEqual(hashlib.sha256(json.dumps(text, ensure_ascii=False).encode()).hexdigest(), digest)
+        for _, group in pairs.groupby("Condition_1_ID"):
+            self.assertEqual(len(group.merge(feedback, on=keys, validate="1:1")), 300)
+
     def test_public_inputs(self):
         check_public()
 
     def test_notebooks(self):
         paths = list((ROOT/"notebooks").glob("*/*.ipynb"))
-        self.assertEqual(len(paths),9)
+        self.assertEqual(len(paths),11)
         for path in paths:
             for cell in json.loads(path.read_text(encoding="utf-8"))["cells"]:
                 if cell["cell_type"] == "code":

@@ -1,9 +1,10 @@
 # Saved results
 
-[Workbook paths](../config/result_files.json) point to the five historical workbooks and the baseline comparison extract. Use the keys below when tracing a table back to its source.
+[Workbook paths](../config/result_files.json) point to the six historical workbooks and the baseline comparison extract. Use the keys below when tracing a table back to its source.
 
 | Key | Rows | One row represents |
 | --- | ---: | --- |
+| baseline_generation | 300 | Accepted feedback, model score line, project keys, word count and feedback hash |
 | baseline_pairs | 600 | One project and iteration compared with the simple baseline in two orders |
 | zs_generation | 600 | One of ten iterations for each of 60 projects |
 | fs_generation | 1,800 | One project, iteration and Few-shot condition across 30 projects and six conditions |

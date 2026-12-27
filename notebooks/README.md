@@ -9,6 +9,8 @@ For the published results, start with **Article_Graphs**. It runs offline with t
 | [Semester_Grouping_and_Classification](02_project_grouping/Semester_Grouping_and_Classification.ipynb) | Unified dataset | Semester distances, two clusters and grade-class metrics |
 | [Descriptive_Statistics](03_descriptive_statistics/Descriptive_Statistics.ipynb) | Unified dataset with rubric scores | Semester and year summaries and effect sizes |
 | [Feedback_Generator](04_feedback_generation/Feedback_Generator.ipynb) | Private Cluster 2 projects and optional examples | Feedback, evaluator scores and checkpoints |
+| [Simple_Baseline_Feedback_Generator](04_feedback_generation/Simple_Baseline_Feedback_Generator.ipynb) | Restricted projects and zero-shot target order | Ten responses per project and resumable checkpoints |
+| [Baseline_AB_Cross_Condition](05_pairwise_evaluation/Baseline_AB_Cross_Condition.ipynb) | Restricted projects, baseline and selected condition | Matched judgments in both orders |
 | [Pairwise_AB_By_K](05_pairwise_evaluation/Pairwise_AB_By_K.ipynb) | Feedback from one experiment family | Within-condition comparisons across iterations |
 | [Pairwise_AB_Cross_Condition](05_pairwise_evaluation/Pairwise_AB_Cross_Condition.ipynb) | Both generation workbooks | Comparisons across conditions at the same iteration |
 | [Build_Example_Bank](06_example_bank/Build_Example_Bank.ipynb) | Zero-shot generations and judgments | Selected feedback for each example project |

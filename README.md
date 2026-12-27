@@ -15,6 +15,7 @@ Research code and saved results for Nadav David Yedid's MSc thesis. The study ex
 The saved experiment contains 600 Zero-shot feedback records, 1,800 Few-shot records, 2,700 Zero-shot A/B pairs, 8,100 Few-shot A/B pairs, and 6,300 cross-condition A/B pairs. Each pair was presented twice, giving 34,200 individual judgments.
 
 [Figure 10](figures/main/10_Baseline_Pooled_Win_Share.png) compares Zero-shot and J=2 Similarity separately with a simple iterative baseline. This exploratory analysis uses [600 additional matched pairs](results/pairwise_evaluation/Simple_Baseline_Pairs.csv) with 1,200 judgments. The mean project-level win shares were 67.3% and 72.7%, respectively. See the [reproduction guide](docs/REPRODUCING.md) for details.
+The [baseline workbook](results/feedback_generation/simple_baseline/Simple_Baseline_Feedback.xlsx) contains all 300 accepted responses. See the [baseline workflow](docs/REPRODUCING.md#generating-and-judging-baseline-feedback) for generation, judging and input requirements.
 
 ## Quick start: public analysis
 
@@ -61,11 +62,11 @@ Public analysis and tests do not require a key and do not make paid API calls. L
 
 | Directory | Contents |
 | --- | --- |
-| `notebooks/` | Nine research notebooks, grouped by stage |
+| `notebooks/` | Eleven research notebooks, grouped by stage |
 | `src/` | Shared preprocessing, notebook-reading, and portable-path helpers |
 | `config/` | Example paths, historical result filenames, and figure titles |
 | `data/` | Public example bank, semester grouping, and feature weights |
-| `results/` | Five final experimental workbooks and analysis/descriptive tables |
+| `results/` | Six feedback and evaluation workbooks, baseline judgments and analysis tables |
 | `figures/` | Eight main figures and fourteen appendix figures |
 | `docs/` | Execution, configuration, experiment, and field documentation |
 | `scripts/` | Preflight and public-analysis entry points |
