@@ -1,6 +1,6 @@
 # Figure index
 
-The export numbers run from 3 through 23. A1–A14 below indicate appendix order. Click an export number for the saved PNG.
+Main figures run from 3 to 10. Appendix filenames retain their original numbering in a separate directory. A1–A14 below indicate appendix order. Click an export number for the saved PNG.
 
 | Export | Placement | Plot |
 | ---: | --- | --- |
@@ -11,6 +11,7 @@ The export numbers run from 3 through 23. A1–A14 below indicate appendix order
 | [7](main/7_Direct_Few_shot_versus_Zero_shot_A_B_Preferences_Matched_I_30.png) | Main | Direct Few-shot versus Zero-shot A/B Preferences - Matched I=30 |
 | [8](main/8_Cross_Condition_Consensus_Win_Share_by_Condition_and_K.png) | Main | Cross-Condition Consensus Win Share by Condition and K |
 | [9](main/9_Overall_Ranking_of_Experimental_Conditions.png) | Main | Overall Ranking of Experimental Conditions |
+| [10](main/10_Baseline_Pooled_Win_Share.png) | Main | Mean project-level win share against the simple iterative baseline |
 | [10](appendix/10_Mean_Feedback_Length_by_Iteration_All_2_400_Unique_Feedbacks.png) | Appendix A1 | Mean Feedback Length by Iteration - All 2,400 Unique Feedbacks |
 | [11](appendix/11_Later_K_Win_Rate_by_Relative_Feedback_Length_All_ZS_and_FS_Pairs.png) | Appendix A2 | Later-K Win Rate by Relative Feedback Length - All ZS and FS Pairs |
 | [12](appendix/12_A_B_Outcome_Shares_by_Experimental_Condition.png) | Appendix A3 | A/B Outcome Shares by Experimental Condition |

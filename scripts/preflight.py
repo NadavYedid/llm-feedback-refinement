@@ -31,11 +31,15 @@ def check_public():
             require(wb.worksheets[0].max_row == n+1, key)
         finally:
             wb.close()
+    baseline = pd.read_csv(saved_result("baseline_pairs"))
+    require(baseline.groupby("Condition_1_ID").size().to_dict() == {"ZS":300, "FS_J2_S":300}
+            and len(baseline) == 600 and not baseline.duplicated(["Condition_1_ID","I","K"]).any()
+            and baseline.Pair_Status.eq("COMPLETED").all(), "baseline grid")
     bank = pd.read_csv(bank_input())
     require(len(bank) == bank.notebook_path.nunique() == 60, "example bank")
     require(set(bank) == set("project_id semester notebook_file notebook_path notebook_metadata reference_feedback".split()), "bank schema")
     require(all(p.startswith("projects/") and ".." not in Path(p).parts for p in bank.notebook_path), "relative project paths")
-    for folder, ids in [("main",range(3,10)),("appendix",range(10,24))]:
+    for folder, ids in [("main",range(3,11)),("appendix",range(10,24))]:
         require(sorted(int(p.name.split("_")[0]) for p in (PUBLIC_ROOT/"figures"/folder).glob("*.png")) == list(ids), folder)
 
 def check_private():

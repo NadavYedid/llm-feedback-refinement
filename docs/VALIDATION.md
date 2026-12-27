@@ -1,6 +1,6 @@
 # Release validation
 
-The public analysis uses the five saved workbooks. Run the commands in the README from the repository root with Python 3.12. For a private checkout, also run `python scripts/preflight.py --private`. The file manifests record the byte length and SHA-256 of each tracked file except the manifest itself. The private project manifest also records the hash of each decompressed notebook.
+The public analysis uses five saved workbooks and the baseline CSV. Run the commands in the README from the repository root with Python 3.12. For a private checkout, also run `python scripts/preflight.py --private`. The file manifests record the byte length and SHA-256 of each tracked file except the manifest itself. The private project manifest also records the hash of each decompressed notebook.
 
 ## Audit scope
 
@@ -10,7 +10,7 @@ On 22 December 2026 the offline audit used public revision `b3cbd9a` and private
 
 The offline run checked 600 and 1,800 generation rows and 2,700, 8,100 and 6,300 comparison rows. The 30 shared targets matched across the three relevant workbooks and the first 30 Zero-shot targets. The run produced 13 aggregate CSV files and 21 numbered figures. All 13 CSVs matched byte for byte. The original 160 DPI export produced larger images. At 100 DPI, now the default, all 21 PNGs matched byte for byte in the audit environment. Fonts and library versions can affect rendering on other systems.
 
-The inference table covers 162 tests across six Holm families. The position diagnostic is separate. It pools 34,200 judgments, using 19,999 bootstrap resamples and 99,999 sign assignments. The main inference families use 9,999 resamples and 9,999 sign assignments. See the analysis notebook for the calculation of each estimate.
+The original inference table covered 162 tests across six Holm families. The position diagnostic is separate. It pools 34,200 judgments, using 19,999 bootstrap resamples and 99,999 sign assignments. The main inference families use 9,999 resamples and 9,999 sign assignments. See the analysis notebook for the calculation of each estimate.
 
 ## Rebuilding the inputs
 
@@ -36,3 +36,7 @@ Each of 30 targets has an ordered list for each of three methods and two example
 With both inputs rebuilt, 19 lists differed only in order and 15 differed in membership. Random selection matched all 60 lists. Similarity matched 53 of 60, and weighted similarity matched 33 of 60. These comparisons measure selection changes. Their effect on generated feedback and judgments remains untested.
 
 Use the [execution guide](REPRODUCING.md) to choose between the historical inputs and an independent rebuild.
+
+## Simple baseline update (27 December 2026)
+
+The offline replay reproduced the original 21 images and 11 unchanged tables byte for byte. The inference and family summary tables now contain 164 tests in seven families. Figure 10 uses 600 additional pairs and two Holm-adjusted comparisons. The full ZIP contains eight main figures and fourteen appendix figures.

@@ -8,11 +8,13 @@ Research code and saved results for Nadav David Yedid's MSc thesis. The study ex
 
 ## What can be reproduced
 
-- **Public access:** reanalyze the saved feedback and A/B judgments and regenerate the statistical tables and all 21 article/appendix figures. No API key or private project access is needed.
+- **Public access:** reanalyze the saved feedback and A/B judgments and regenerate the statistical tables and all 22 article/appendix figures. No API key or private project access is needed.
 - **Authorized private access:** inspect the project notebooks and grade-derived datasets, validate example selection, and run generation or judging with your own API key.
 - **Optional raw preparation:** rebuild metadata and grade tables into a new output directory. The default experiment uses the frozen historical datasets supplied privately.
 
 The saved experiment contains 600 Zero-shot feedback records, 1,800 Few-shot records, 2,700 Zero-shot A/B pairs, 8,100 Few-shot A/B pairs, and 6,300 cross-condition A/B pairs. Each pair was presented twice, giving 34,200 individual judgments.
+
+[Figure 10](figures/main/10_Baseline_Pooled_Win_Share.png) compares Zero-shot and J=2 Similarity separately with a simple iterative baseline. This exploratory analysis uses [600 additional matched pairs](results/pairwise_evaluation/Simple_Baseline_Pairs.csv) with 1,200 judgments. The mean project-level win shares were 67.3% and 72.7%, respectively. See the [reproduction guide](docs/REPRODUCING.md) for details.
 
 ## Quick start: public analysis
 
@@ -64,7 +66,7 @@ Public analysis and tests do not require a key and do not make paid API calls. L
 | `config/` | Example paths, historical result filenames, and figure titles |
 | `data/` | Public example bank, semester grouping, and feature weights |
 | `results/` | Five final experimental workbooks and analysis/descriptive tables |
-| `figures/` | Seven main figures and fourteen appendix figures |
+| `figures/` | Eight main figures and fourteen appendix figures |
 | `docs/` | Execution, configuration, experiment, and field documentation |
 | `scripts/` | Preflight and public-analysis entry points |
 | `tests/` | Checks that run without an API key |
@@ -74,4 +76,8 @@ Read [the execution guide](docs/REPRODUCING.md) before starting a new experiment
 
 ## License and citation
 
-The owner has deferred choosing a redistribution license. No MIT or Apache license has been granted by this release. Contact the owner about permissions. Citation metadata is provided in `CITATION.cff`.
+- Original software, including scripts, code cells, tests and inline code comments, is available under the [MIT License](LICENSE).
+- Original research documentation, explanatory notebook prose and figures by Nadav David Yedid are available under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Credit Nadav David Yedid, link to this repository and the license, and indicate any changes.
+- These grants exclude experimental data, generated feedback, judgments, student materials and third-party content. Existing rights and applicable third-party terms remain in effect. No license is granted here for the separate private repository.
+
+Neither license requires a fee. Both allow commercial reuse subject to their terms. Citation metadata is in [CITATION.cff](CITATION.cff).

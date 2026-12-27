@@ -56,9 +56,11 @@ def export_figure(fig, title):
     for folder, key, start in [("main","ARTICLE_FIGURES",3),("appendix","APPENDIX_FIGURES",10)]:
         if title in titles[key]:
             stem = re.sub("[^A-Za-z0-9]+","_",title).strip("_")
+            if title == 'Mean Project-Level Win Share Against the Simple Iterative Baseline':
+                stem = 'Baseline_Pooled_Win_Share'  # Keep the manuscript filename.
             p = OUTPUT_ROOT/"figures"/folder/f"{start+titles[key].index(title)}_{stem}.png"
             p.parent.mkdir(parents=True,exist_ok=True)
-            fig.savefig(p, dpi=100, bbox_inches="tight")
+            fig.savefig(p, dpi=400 if stem == "Baseline_Pooled_Win_Share" else 100, bbox_inches="tight")
             EXPORTED_FIGURES[title] = p
 
 def export_figures_zip():

@@ -4,9 +4,9 @@ Use section A to recover the reported tables and figures. For historical selecti
 
 ## A. Reproduce the reported analysis
 
-Install `requirements.txt` and run `python scripts/run_analysis.py`, or execute `notebooks/07_results_analysis/Article_Graphs.ipynb` in order. This uses the five saved public result workbooks. It requires neither private project data nor an API key.
+Install `requirements.txt` and run `python scripts/run_analysis.py`, or execute `notebooks/07_results_analysis/Article_Graphs.ipynb` in order. This uses the five saved public result workbooks and the baseline CSV. It requires neither private project data nor an API key.
 
-Numerical tables are saved to `OUTPUT_ROOT/analysis/`, PNGs to `OUTPUT_ROOT/figures/`, and a ZIP contains the 21 selected figures. Main figures are numbered 3-9; appendix figures are numbered 10-23. PNG export uses 100 DPI to match the reference files. Compare tables with `results/analysis/` and PNGs with `figures/main/` and `figures/appendix/`. Clear any workbook overrides before replaying the published analysis.
+Numerical tables are saved to `OUTPUT_ROOT/analysis/`, PNGs to `OUTPUT_ROOT/figures/`, and a ZIP contains the 22 selected figures. Main figures are numbered 3-10; appendix figures are numbered 10-23. Figure 10 uses 400 DPI. The other PNGs use 100 DPI to match the reference files. Compare tables with `results/analysis/` and PNGs with `figures/main/` and `figures/appendix/`. Clear any workbook overrides before replaying the published analysis.
 
 ## B. Run a new experiment using the historical target population
 
@@ -53,3 +53,9 @@ For an offline check of the historical bank alone, use the default paths and run
 ## Input protection
 
 Keep private outputs under the same access restrictions as their inputs. Use a fresh output directory for each independent experiment and reuse checkpoints only with the same configuration. Preserve the historical row order and keep the original datasets, weights and workbooks unchanged.
+
+## Figure 10 and the two baseline contrasts
+
+Section 7 reads the [baseline pair extract](../results/pairwise_evaluation/Simple_Baseline_Pairs.csv). It contains only project indices, iterations, condition IDs, presentation orders, status and decisions. The historical ID `Naive` denotes the simple iterative baseline. The public extract supports statistical replay without the full feedback workbooks or any model calls.
+
+For each condition, the notebook checks 30 projects at ten iterations against the original project grid. It reconstructs consensus from the two presentation orders and excludes discordant pairs from win shares. Zero-shot won 153 of 222 decided pairs and J=2 Similarity won 163 of 223. Figure 10 averages within-project rates with equal project weights. Its filename retains `Pooled` for compatibility with the manuscript. The bars represent project means. The two exploratory contrasts have their own Holm correction and do not enter the original position or length diagnostics.

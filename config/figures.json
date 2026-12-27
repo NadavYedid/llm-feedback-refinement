@@ -6,7 +6,8 @@
     "Within-Condition Pairwise Win Share by Iteration - All Seven Conditions",
     "Direct Few-shot versus Zero-shot A/B Preferences - Matched I=30",
     "Cross-Condition Consensus Win Share by Condition and K",
-    "Overall Ranking of Experimental Conditions"
+    "Overall Ranking of Experimental Conditions",
+    "Mean Project-Level Win Share Against the Simple Iterative Baseline"
   ],
   "APPENDIX_FIGURES": [
     "Mean Feedback Length by Iteration - All 2,400 Unique Feedbacks",

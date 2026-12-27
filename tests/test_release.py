@@ -32,8 +32,8 @@ class TestRelease(unittest.TestCase):
 
     def test_holm(self):
         frame = pd.read_csv(ROOT/"results/analysis/article_inference.csv")
-        self.assertEqual(len(frame),162)
-        self.assertEqual(sorted(frame.groupby("Family").size()),[3,9,9,15,63,63])
+        self.assertEqual(len(frame),164)
+        self.assertEqual(sorted(frame.groupby("Family").size()),[2,3,9,9,15,63,63])
         for _, group in frame.groupby("Family"):
             ordered = group.sort_values("P_Raw")
             expected = np.minimum(1,np.maximum.accumulate(ordered.P_Raw.to_numpy()*np.arange(len(group),0,-1)))
